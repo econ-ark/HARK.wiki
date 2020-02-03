@@ -3,7 +3,7 @@
 ## HARK 1.0 Status Quo
 
 HARK currently scaffolds the modeling and solving of two kinds of problems:
- * Bellman equations of MDP models
+ * Bellman equations of continuous MDP models
    * In the implementation of the solutions to these problems, HARK generally uses [policy iteration](https://github.com/econ-ark/HARK/issues/483#issuecomment-580956673), a dynamic programming algorithm.
  * Bellman equations for rational expectation equilibrium MMDP models
 
@@ -15,7 +15,7 @@ Rather, each subclass of AgentType implements the policy iteration algorithm ane
 Dolo provides methods for:
 
  * Reading a `.yaml` file specified according to `dolang`, and compiling it into a `dolo.compiler.model.Model` class.
- * A variety of algorithms, in `dolo.algos`, which can operate on the models and find solutions/generate results. These include:
+ * A variety of [algorithms](https://dolo.readthedocs.io/en/latest/algos.html), in `dolo.algos`, which can operate on the models and find solutions/generate results. These include:
    * Value iteration
    * Stochastic simulations
 
