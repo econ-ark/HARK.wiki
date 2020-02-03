@@ -18,6 +18,8 @@ Dolo provides methods for:
  * A variety of [algorithms](https://dolo.readthedocs.io/en/latest/algos.html), in `dolo.algos`, which can operate on the models and find solutions/generate results. These include:
    * Value iteration
 
+Dolo does not currently have a [policy iteration](https://github.com/EconForge/dolo/issues/178) solution algorithm.
+
 # 2.0 Integration Plan
 
 ## dolark
