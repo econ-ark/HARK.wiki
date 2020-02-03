@@ -15,10 +15,18 @@ Rather, each subclass of AgentType implements the policy iteration algorithm ane
 Dolo provides methods for:
 
  * Reading a `.yaml` file specified according to `dolang`, and compiling it into a `dolo.compiler.model.Model` class.
- * A variety of algorithms, in `dolo.algos`, which can operate on the models and find solutions.
+ * A variety of algorithms, in `dolo.algos`, which can operate on the models and find solutions/generate results. These include:
+  * Value iteration
+  * Stochastic simulations
 
 # 2.0 Integration Plan
 
 ## dolark
 
 dolark is envisioned as a toolkit that uses the machinery of dolo, but expanded to use rational expectation equilibrium MMDP's.
+
+## HARK 2.0
+
+In the future, HARK can import dolo. The HARK interface can be an alternative way of writing `dolo.compiler.model.Model` instances (and subclasses of them).
+
+This way, HARK can take advantage of more generic model and solution code while being backwards compatible for REMARKs and pedagogical materials.
