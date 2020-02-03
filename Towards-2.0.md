@@ -17,7 +17,6 @@ Dolo provides methods for:
  * Reading a `.yaml` file specified according to `dolang`, and compiling it into a `dolo.compiler.model.Model` class.
  * A variety of [algorithms](https://dolo.readthedocs.io/en/latest/algos.html), in `dolo.algos`, which can operate on the models and find solutions/generate results. These include:
    * Value iteration
-   * Stochastic simulations
 
 # 2.0 Integration Plan
 
