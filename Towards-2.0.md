@@ -1,6 +1,6 @@
 # Status Quo
 
-## HARK 1.0 Status Quo
+## HARK 0.x.y Status Quo
 
 HARK currently scaffolds the modeling and solving of two kinds of problems:
 1. Bellman solutions of one-agent Markov Decision Problems
@@ -25,6 +25,20 @@ Dolo provides methods for:
    * Value iteration
 
 Dolo does not currently have a [policy iteration](https://github.com/EconForge/dolo/issues/178) solution algorithm.
+
+# HARK 1.0 Refactoring/Feature Targets
+
+https://github.com/econ-ark/HARK/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0
+
+* Improved logging #180 #247
+* PEP8 Style conventions #528 #545
+* Class encapsulation of discretize probability distributions #519
+* Complete API documentation #492
+* Rationalize plotting workflow #520
+* Solution handling #481 #482
+* Model inspection #479
+* Class/method architecture #538
+* Solution/Simulation disentanglement #495
 
 # 2.0 Integration Plan
 
