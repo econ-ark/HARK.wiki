@@ -30,15 +30,21 @@ Dolo does not currently have a [policy iteration](https://github.com/EconForge/d
 
 https://github.com/econ-ark/HARK/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0
 
-* Improved logging #180 #247
-* PEP8 Style conventions #528 #545
-* Class encapsulation of discretize probability distributions #519
-* Complete API documentation #492
-* Rationalize plotting workflow #520
-* Solution handling #481 #482
-* Model inspection #479
-* Class/method architecture #538
+* Namespace states and transition function #761
+* Namespacing shocks
+  * Model inspection https://github.com/econ-ark/HARK/issues/479
+  * Model equivalence https://github.com/econ-ark/HARK/issues/612
+
+
 * Solution/Simulation disentanglement #495
+  * Solution handling ~#481~ #482
+
+* PEP8 Style conventions #528 #545  See https://github.com/econ-ark/governance/issues/5
+* Complete API documentation #492
+* Class/method architecture #538
+
+* Improved logging #130 ~#247~
+* ~Class encapsulation of discretize probability distributions #519~
 
 # 2.0 Integration Plan
 
