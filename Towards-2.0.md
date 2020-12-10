@@ -45,6 +45,7 @@ https://github.com/econ-ark/HARK/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0
 
 * Improved logging #130 ~#247~
 * ~Class encapsulation of discretize probability distributions #519~
+* Drop 3.6 support, include 3.8, punt on 3.9
 
 # 2.0 Integration Plan
 
