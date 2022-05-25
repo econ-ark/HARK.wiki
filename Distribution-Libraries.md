@@ -10,6 +10,7 @@ This is a list of Python libraries that represent probability distributions.
 * [dolo.py](https://github.com/EconForge/dolo.py/blob/master/dolo/numeric/distribution.py)
 * [SymPy](https://docs.sympy.org/latest/modules/stats.html)
 * [pgmpy](https://pgmpy.org/index.html)
+* [pyro.ai](http://pyro.ai/)
  
 ## Features
 
