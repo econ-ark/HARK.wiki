@@ -30,3 +30,7 @@ This is a list of features we want for our representation of distributions in HA
       * matrix_object = Matricize(_next_state_expr_,[`x`,`y`],next_state_gridpoints)
       * _next_state_expr_ is some expression explaining how the distributions `x` and `y` map into some next state
       * the next state need not be `x` and `y` (though it will be for a Markov process
+
+## Notes on the revision of the libraries
+
+@Mv77: A quick look over the libraries that have been put forward reveals that the stats community does not seem to use the term ''discretization'', or at least not with the same meaning we are using here. I think the analogue to what we are looking for is ''quadratures''. 
