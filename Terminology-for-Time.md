@@ -54,3 +54,9 @@ An example model:
     - "step_expectations_portfolio_construct"
     - "stage_portfolio_optimize"
     - "step_expectations_value_construct"
+
+-------------------------------------
+
+History:
+
+- Earlier discussion about this: #991
