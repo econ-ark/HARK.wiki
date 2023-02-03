@@ -60,3 +60,22 @@ An example model:
 History:
 
 - Earlier discussion about this: #991
+
+--------------------------------------
+
+### Time-varying parameters
+
+CDC [comments](https://github.com/econ-ark/HARK/pull/1221#issuecomment-1413034453)
+
+> But this problem illustrates why my strongly held view is that the default way of building models should be to define a terminal period, then define the problem for , then define the solution for , and so on. Part of the "defining" would be to specify the value for that is period-specific.
+
+#### Scoping parameters
+
+You can share parameters within a tick,
+but not across ticks.
+
+Parameters may be shared between stages.
+
+#### But.... the ticks
+
+Placement of the ticks can be flexible -- it depends on what's useful, convenient, or intuitive.
