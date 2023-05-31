@@ -121,5 +121,5 @@ _This section may just be a bullet list including links to any discussions regar
 
 ## References and Footnotes
 
-- C. Carroll. Untitled. https://github.com/llorracc/SolvingMicroDSOPs/blob/master/subfile-the-problem.pdf
+- C. Carroll. DARK Configuration Proposal. https://github.com/llorracc/SolvingMicroDSOPs/blob/master/subfile-the-problem.pdf
 
