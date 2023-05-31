@@ -111,8 +111,11 @@ CDC: We consider a "nonce" as a freely available temporal indicator that we have
 
 _This section may just be a bullet list including links to any discussions regarding the EEP:_
 
+- https://github.com/econ-ark/HARK/issues/95
+- https://github.com/econ-ark/HARK/issues/983
 - https://github.com/econ-ark/HARK/issues/991
 - [comments](https://github.com/econ-ark/HARK/pull/1221#issuecomment-1413034453)
+- https://github.com/econ-ark/HARK/issues/1040
 - https://github.com/econ-ark/HARK/issues/1264
 
 ## References and Footnotes
