@@ -114,6 +114,7 @@ _This section may just be a bullet list including links to any discussions regar
 - https://github.com/econ-ark/HARK/issues/95
 - https://github.com/econ-ark/HARK/issues/983
 - https://github.com/econ-ark/HARK/issues/991
+- https://github.com/econ-ark/HARK/issues/997
 - [comments](https://github.com/econ-ark/HARK/pull/1221#issuecomment-1413034453)
 - https://github.com/econ-ark/HARK/issues/1040
 - https://github.com/econ-ark/HARK/issues/1264
